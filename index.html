@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gestionnaire de tâches avec technique Pomodoro intégrée">
+    <meta name="theme-color" content="#6366f1">
+    <title>PomodoList - Productivité & Pomodoro</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">🍅 PomodoList</h1>
+                <div class="header-actions">
+                    <button id="themeToggle" class="btn-icon" aria-label="Changer le thème">
+                        🌙
+                    </button>
+                    <button id="statsBtn" class="btn-icon" aria-label="Statistiques">
+                        📊
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Pomodoro Timer -->
+            <section class="pomodoro-section">
+                <div class="timer-card">
+                    <div class="timer-display" id="timerDisplay">25:00</div>
+                    <div class="timer-label" id="timerLabel">Focus Time</div>
+                    <div class="progress-ring">
+                        <svg width="280" height="280">
+                            <circle cx="140" cy="140" r="130" class="progress-ring-circle-bg"></circle>
+                            <circle cx="140" cy="140" r="130" class="progress-ring-circle" id="progressCircle"></circle>
+                        </svg>
+                    </div>
+                    <div class="timer-controls">
+                        <button id="startBtn" class="btn btn-primary">
+                            <span>▶</span> Démarrer
+                        </button>
+                        <button id="pauseBtn" class="btn btn-secondary" style="display: none;">
+                            <span>⏸</span> Pause
+                        </button>
+                        <button id="resetBtn" class="btn btn-outline">
+                            <span>↻</span> Réinitialiser
+                        </button>
+                    </div>
+                    <div class="pomodoro-count">
+                        <span id="pomodoroCount">0</span> Pomodoros aujourd'hui
+                    </div>
+                </div>
+            </section>
+
+            <!-- Task Section -->
+            <section class="tasks-section">
+                <div class="task-input-container">
+                    <h2>Mes Tâches</h2>
+                    <div class="task-input-group">
+                        <input 
+                            type="text" 
+                            id="taskInput" 
+                            placeholder="Ajouter une nouvelle tâche..."
+                            class="task-input"
+                        >
+                        <button id="addTaskBtn" class="btn btn-primary">
+                            + Ajouter
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Task Filters -->
+                <div class="task-filters">
+                    <button class="filter-btn active" data-filter="all">
+                        Toutes <span class="badge" id="badgeAll">0</span>
+                    </button>
+                    <button class="filter-btn" data-filter="active">
+                        Actives <span class="badge" id="badgeActive">0</span>
+                    </button>
+                    <button class="filter-btn" data-filter="completed">
+                        Complétées <span class="badge" id="badgeCompleted">0</span>
+                    </button>
+                </div>
+
+                <!-- Task List -->
+                <div class="task-list" id="taskList">
+                    <!-- Les tâches seront ajoutées ici dynamiquement -->
+                </div>
+
+                <div class="task-actions">
+                    <button id="clearCompletedBtn" class="btn btn-outline btn-sm">
+                        🗑️ Supprimer les tâches complétées
+                    </button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Stats Modal -->
+    <div id="statsModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>📊 Statistiques</h2>
+                <button class="modal-close" id="closeStatsModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalPomodoros">0</div>
+                        <div class="stat-label">Pomodoros totaux</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalTasks">0</div>
+                        <div class="stat-label">Tâches créées</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="completedTasks">0</div>
+                        <div class="stat-label">Tâches complétées</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="completionRate">0%</div>
+                        <div class="stat-label">Taux de réussite</div>
+                    </div>
+                </div>
+                <div class="stats-info">
+                    <p>🎯 Continue comme ça ! La régularité est la clé de la productivité.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/pomodoro.js"></script>
+    <script src="js/tasks.js"></script>
+    <script src="js/stats.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
