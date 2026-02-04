@@ -16,7 +16,7 @@ Un gestionnaire de tâches moderne combinant la puissance de la méthode Pomodor
 
 ```bash
 # Cloner le repository
-git clone https://github.com/votre-username/pomodolist.git
+git clone https://github.com/Kanoox/pomodolist.git
 
 # Accéder au dossier
 cd pomodolist
@@ -65,10 +65,6 @@ pomodolist/
 3. **Marquer comme complété** : Cochez la tâche une fois terminée
 4. **Voir vos stats** : Consultez vos statistiques de productivité dans l'onglet dédié
 
-## 🎨 Captures d'écran
-
-![Interface principale](screenshot.png)
-
 ## 📈 Améliorations futures
 
 - [ ] Synchronisation cloud
@@ -94,7 +90,7 @@ MIT License - voir le fichier [LICENSE](LICENSE) pour plus de détails.
 
 ## 👤 Auteur
 
-Votre Nom - [@votre-username](https://github.com/votre-username)
+Kanoox - [@Kanoox](https://github.com/Kanoox)
 
 ---
 

@@ -6,7 +6,7 @@ Merci de votre intérêt pour contribuer à PomodoList ! 🎉
 
 ### Signaler un bug
 
-1. Vérifiez que le bug n'a pas déjà été signalé dans les [Issues](https://github.com/votre-username/pomodolist/issues)
+1. Vérifiez que le bug n'a pas déjà été signalé dans les [Issues](https://github.com/Kanoox/pomodolist/issues)
 2. Créez une nouvelle issue avec le template "Bug Report"
 3. Décrivez le problème de manière détaillée avec des étapes pour le reproduire
 
@@ -21,7 +21,7 @@ Merci de votre intérêt pour contribuer à PomodoList ! 🎉
 1. **Fork** le projet
 2. **Clone** votre fork localement
    ```bash
-   git clone https://github.com/votre-username/pomodolist.git
+   git clone https://github.com/Kanoox/pomodolist.git
    ```
 3. Créez une **branche** pour votre fonctionnalité
    ```bash
